@@ -38,4 +38,4 @@ packaging==26.0
 tensorboard==2.19.0
 liger-kernel==0.5.10
 safetensors==0.4.5
-langchain==0.0.325
+langchain==1.3.9
