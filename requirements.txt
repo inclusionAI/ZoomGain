@@ -19,7 +19,7 @@ multiprocess==0.70.19
 fsspec==2026.3.0
 tensordict==0.10.0
 torchdata==0.11.0
-hydra-core==1.3.2
+hydra-core==1.3.8
 omegaconf==2.3.0
 codetiming==1.4.0
 pyvers==0.1.0
