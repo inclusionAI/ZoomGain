@@ -4,7 +4,7 @@ vllm==0.19.1
 transformers==5.7.0
 ray==2.55.1
 TransferQueue==0.1.8
-datasets==5.0.0
+datasets==5.0.1
 accelerate==1.13.0
 peft==0.19.1
 qwen-vl-utils==0.0.14
