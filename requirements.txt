@@ -31,7 +31,7 @@ flash-linear-attention==0.5.2
 causal-conv1d==1.6.2.post1
 flash-attn==2.8.3
 numpy==2.2.6
-pyarrow==21.0.0
+pyarrow==23.0.1
 dill==0.4.1
 wandb==0.19.11
 packaging==26.0
